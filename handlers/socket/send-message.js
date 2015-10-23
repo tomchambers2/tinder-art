@@ -14,5 +14,5 @@ module.exports = function(message) {
 
 	tinder.sendMessage(this.matchId, message, function(err) {
 		if (err) throw err
-	})	
+	})
 }
